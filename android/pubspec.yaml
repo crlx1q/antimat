@@ -1,0 +1,96 @@
+name: antimat
+description: "Antimat - Контроль нецензурной лексики"
+publish_to: 'none'
+version: 1.3.3+33
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.1.1
+  flutter_local_notifications: ^17.1.2
+  flutter_svg: ^2.0.9
+  fl_chart: ^0.65.0
+  
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  shared_preferences: ^2.2.2
+  
+  # Network
+  dio: ^5.4.0
+  connectivity_plus: ^5.0.2
+
+  # Push
+  firebase_core: ^2.24.2
+  firebase_messaging: ^14.7.10
+  
+  # Audio
+  audioplayers: ^5.2.1
+  
+  # Speech Recognition
+  speech_to_text: ^7.0.0
+  vosk_flutter: ^0.3.48
+  
+  # Background Service
+  flutter_foreground_task: ^6.1.3
+  
+  # Permissions
+  permission_handler: ^12.0.1
+  
+  # Deep Links
+  app_links: ^6.4.1
+  
+  # Utils
+  intl: ^0.18.1
+  uuid: ^4.2.2
+  package_info_plus: ^8.0.0
+  
+  # File handling
+  open_file: ^3.5.0
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.1
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.7
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/Montserrat-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Montserrat-SemiBold.ttf
+          weight: 600
+        - asset: assets/fonts/Montserrat-Bold.ttf
+          weight: 700
+    - family: BebasNeue
+      fonts:
+        - asset: assets/fonts/BebasNeue-Regular.ttf
+  
+  assets:
+    - assets/fonts/
+    - assets/sounds/
+    - assets/logo.png
+    - assets/models/vosk-model-small-ru-0.22/
+    - assets/models/vosk-model-small-ru-0.22/am/
+    - assets/models/vosk-model-small-ru-0.22/conf/
+    - assets/models/vosk-model-small-ru-0.22/graph/
+    - assets/models/vosk-model-small-ru-0.22/graph/phones/
+    - assets/models/vosk-model-small-ru-0.22/ivector/
+
+dependency_overrides:
+  permission_handler: ^12.0.1
+  permission_handler_android: ^13.0.1
+  permission_handler_apple: ^9.4.7
+  permission_handler_platform_interface: ^4.3.0
+

@@ -1,0 +1,40 @@
+# Dependencies & environment
+node_modules/
+**/node_modules/
+.env
+.env.*
+*.log
+
+# Build & compiled output
+build/
+**/build/
+dist/
+**/dist/
+.dart_tool/
+**/.dart_tool/
+
+# Android & Gradle
+.gradle/
+**/.gradle/
+.kotlin/
+**/.kotlin/
+local.properties
+**/local.properties
+*.apk
+*.aab
+
+# IDE & OS
+.idea/
+**/.idea/
+.vscode/
+**/.vscode/
+*.iml
+**/*.iml
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
